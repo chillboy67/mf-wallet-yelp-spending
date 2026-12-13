@@ -7,7 +7,7 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
 
 const line =
-  "1/5 stars. He feeds me receipts, starves me before payday, then acts surprised when the card declines at a place called 'Treat Yourself Tuesdays.'";
+  "1/5 stars. He feeds me receipts, starves me before payday, then looks genuinely shocked when the card declines at 'Treat Yourself Tuesdays.'";
 
 writeFileSync(outDir + '/entry.txt', line);
 
